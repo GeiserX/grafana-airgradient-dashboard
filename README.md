@@ -35,8 +35,8 @@ Needs an AirGradient ONE in Home Assistant with the [Prometheus integration](htt
 If you are building out your air-quality setup, these pair well with the dashboard:
 
 - **[Seeed Studio](https://www.seeedstudio.com/?ref=z9chjIn)** — Home Assistant Green and air-quality and environment sensors; Seeed's referral promotion applies when one is running.
-- **[Better Stack](https://betterstack.com/?ref=b-kcns)** — uptime monitoring and alerts: an alert when Grafana or Prometheus stops answering, so a gap in the readings never goes unnoticed.
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run Grafana and Prometheus; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[Better Stack](https://betterstack.com/?ref=b-kcns)** — uptime monitoring and alerts: an alert when Grafana or Prometheus stops answering. It does not catch a sensor that stops reporting; use a Grafana no-data alert for that.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run Grafana and Prometheus; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
