@@ -30,18 +30,17 @@ Needs an AirGradient ONE in Home Assistant with the [Prometheus integration](htt
 
 - [Usage](docs/usage.md): the entities each panel expects, the datasource UID, provisioning
 
-## Support this project
+## Useful tools & discounts
 
-Some links below are referral links — using them supports this project at no extra cost to you.
+If you are building out your air-quality setup, these pair well with the dashboard:
 
-- [Seeed Studio](https://www.seeedstudio.com/?ref=z9chjIn): Home Assistant Green and air-quality and environment sensors, with Seeed's referral promotion when one is running.
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan (new customers), for a Linux VPS to run Grafana and Prometheus.
+- **[Seeed Studio](https://www.seeedstudio.com/?ref=z9chjIn)** — Home Assistant Green and air-quality and environment sensors; Seeed's referral promotion applies when one is running.
+- **[Better Stack](https://betterstack.com/?ref=b-kcns)** — uptime monitoring and alerts: an alert when Grafana or Prometheus stops answering. It does not catch a sensor that stops reporting; use a Grafana no-data alert for that.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run Grafana and Prometheus; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
+- **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
+- More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
-Every GeiserX discount and way to help is on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
-
-[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware. Its sign-up links are referral links that also support these projects.
-
-A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+<sub>Some links above may be affiliate links — if you use them, the author may earn a small commission at no extra cost to you, which helps keep this project maintained. Direct support: [GitHub Sponsors](https://github.com/sponsors/geiserx) · [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).</sub>
 
 ## License
 
